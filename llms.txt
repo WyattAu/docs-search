@@ -1,0 +1,14 @@
+# docs-search
+
+> Client-side search index for docs sites: FST term dictionary, tf postings with full BM25, optional quantized-vector section (vectors feature), wasm32-clean bytes-in/bytes-out format (docs-core extension program, SPEC.md REQ-Q). Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [docs-search](https://docs.rs/docs-search): v0.3.1, Client-side search index for docs sites: FST term dictionary, tf postings with full BM25, optional quantized-vector section (vectors feature), wasm32-clean bytes-in/bytes-out format (docs-core extension program, SPEC.md REQ-Q)
+
+## Docs
+
+- [docs-search site](https://docs-search.wyattau.com/)
+- [Source](https://github.com/WyattAu/docs-search)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
