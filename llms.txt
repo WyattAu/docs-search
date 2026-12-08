@@ -12,3 +12,11 @@
 - [Source](https://github.com/WyattAu/docs-search)
 - [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
 - [Estate tools](https://tools.wyattau.com/)
+
+## Related estate sites
+
+- [docs-core](https://docs-core.wyattau.com/): same estate area, Rust docs pipeline core (L2): CommonMark+GFM to HTML with astro-island-compatibl
+- [docs-symbols](https://docs-symbols.wyattau.com/): same estate area, Rust, Apache-2.0. Symbol-anchored source extraction: tree-sitter resolution of a
+- [docs-witness](https://docs-witness.wyattau.com/): same estate area, Rust, Apache-2.0. Deterministic WASI execution witnesses: fresh wasmtime engine 
+- [docs-proof](https://docs-proof.wyattau.com/): same estate area, Rust, Apache-2.0. Lean proof certificates: versioned record (theorem, sha256 sou
+- [docs-compiler](https://docs-compiler.wyattau.com/): same estate area, Rust, Apache-2.0. The composition CLI (L3): include-symbol (docs-symbols), witne
