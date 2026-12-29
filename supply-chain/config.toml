@@ -4,6 +4,9 @@
 [cargo-vet]
 version = "0.10"
 
+[imports.mozilla]
+url = "https://raw.githubusercontent.com/mozilla/supply-chain/main/audits.toml"
+
 [[exemptions.addr2line]]
 version = "0.25.1"
 criteria = "safe-to-run"
@@ -22,14 +25,6 @@ criteria = "safe-to-run"
 
 [[exemptions.autocfg]]
 version = "1.5.1"
-criteria = "safe-to-run"
-
-[[exemptions.bit-set]]
-version = "0.11.1"
-criteria = "safe-to-run"
-
-[[exemptions.bit-vec]]
-version = "0.10.1"
 criteria = "safe-to-run"
 
 [[exemptions.bitflags]]
@@ -70,14 +65,6 @@ criteria = "safe-to-run"
 
 [[exemptions.cobs]]
 version = "0.3.0"
-criteria = "safe-to-run"
-
-[[exemptions.core_detect]]
-version = "1.0.0"
-criteria = "safe-to-run"
-
-[[exemptions.cpufeatures]]
-version = "0.3.1"
 criteria = "safe-to-run"
 
 [[exemptions.cranelift-assembler-x64]]
@@ -168,10 +155,6 @@ criteria = "safe-to-run"
 version = "0.1.15"
 criteria = "safe-to-run"
 
-[[exemptions.fnv]]
-version = "1.0.7"
-criteria = "safe-to-run"
-
 [[exemptions.foldhash]]
 version = "0.1.5"
 criteria = "safe-to-run"
@@ -190,10 +173,6 @@ criteria = "safe-to-run"
 
 [[exemptions.hashbrown]]
 version = "0.15.5"
-criteria = "safe-to-run"
-
-[[exemptions.hashbrown]]
-version = "0.17.1"
 criteria = "safe-to-run"
 
 [[exemptions.heck]]
