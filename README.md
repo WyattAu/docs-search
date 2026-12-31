@@ -76,4 +76,11 @@ locally per release).
 tests) under clippy `-D warnings` with the estate decoder-pattern denies
 (`unwrap`/`expect`/`panic`/`indexing_slicing` lifted in test targets only).
 
+## Estate index bridge
+
+The `estate_bridge` example runs this crate's BM25 over the shared estate
+index: `cd ~/dev/src/github.com/WyattAu/docs-search && cargo run --example estate_bridge -- ~/.cache/estate-index/index.json.gz "balance ledger" 20000` (positional args: index path, query, doc cap). It prints
+BM25-ranked `score`, symbol, and `repo/path:line` for the top hits, e.g.
+`score 19.8851 AccountBalance ledger-kit/src/balance.rs:75`.
+
 Licensed under MIT OR Apache-2.0.
