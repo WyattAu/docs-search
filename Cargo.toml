@@ -35,6 +35,11 @@ thiserror = "2"
 
 [dev-dependencies]
 proptest = "1"
+# estate_bridge example only (examples/estate_bridge.rs): ingest estate-index's
+# gzipped JSON symbol index. Dev-only — the library's dependency floor and the
+# wasm32 build are untouched.
+flate2 = "1"
+serde_json = "1"
 # The wasm reader oracle (tests/wasm_reader.rs) loads the built cdylib
 # in wasmtime and drives the C ABI exactly as the browser JS glue does.
 # Host-only (dev), gated on DOCS_SEARCH_WASM in CI.
